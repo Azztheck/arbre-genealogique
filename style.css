@@ -48,6 +48,11 @@ body.seve #voile{opacity:.18}
 body.seve #coins i{filter:brightness(1.55) saturate(1.2);opacity:1}
 body.seve #lum,body.seve header,body.seve nav{text-shadow:0 0 5px var(--pan),0 0 10px var(--pan),0 0 2px var(--pan)}
 
+#fiche .acc{font:italic 400 21px/1.35 var(--ft);margin:14px 0 18px}#fiche .num{margin:0 0 8px}
+#fiche .det{margin:34px 0 8px}#fiche .det summary{display:inline-block;list-style:none;font:500 13.5px var(--fx);padding:7px 15px;border:1px solid var(--trait);border-radius:99px;opacity:.78;text-decoration:none;cursor:pointer}#fiche .det summary::-webkit-details-marker{display:none}#fiche .det summary:hover,#fiche .det[open] summary{opacity:1}
+#fiche .det[open] summary{margin-bottom:12px}#fiche .det h4{font:500 12.5px var(--fx);letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin:18px 0 6px}#fiche .det .conte{font-size:16px}
+#fiche .tec{margin:0;padding-left:18px;font:400 14.5px/1.45 var(--fx)}#fiche .tec li{margin:0 0 7px}#fiche .tec a{color:inherit;word-break:break-all}
+
 #fond img.plan{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;will-change:transform;pointer-events:none}
 #c,#h{will-change:transform}
 html,body{overscroll-behavior:none;-webkit-text-size-adjust:100%}
