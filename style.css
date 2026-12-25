@@ -53,6 +53,14 @@ body.seve #lum,body.seve header,body.seve nav{text-shadow:0 0 5px var(--pan),0 0
 #fiche .det[open] summary{margin-bottom:12px}#fiche .det h4{font:500 12.5px var(--fx);letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin:18px 0 6px}#fiche .det .conte{font-size:16px}
 #fiche .tec{margin:0;padding-left:18px;font:400 14.5px/1.45 var(--fx)}#fiche .tec li{margin:0 0 7px}#fiche .tec a{color:inherit;word-break:break-all}
 
+/* frères, sœurs et cousins : case à cocher (désactivée au départ) */
+#modes{flex-wrap:wrap}#b-col{display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 10px;cursor:pointer;font:500 21px/1 var(--ft);user-select:none;-webkit-tap-highlight-color:transparent}
+#b-col input{-webkit-appearance:none;appearance:none;width:15px;height:15px;margin:0;border:1.2px solid currentColor;border-radius:2px;background:transparent;display:grid;place-content:center;cursor:pointer;flex:none}
+#b-col input::before{content:'';width:9px;height:9px;transform:scale(0);transition:transform .14s;background:currentColor;clip-path:polygon(12% 46%,0 66%,42% 100%,100% 18%,82% 0,40% 62%)}
+#b-col input:checked::before{transform:scale(1)}#b-col:hover span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}#b-col input:checked+span{color:var(--acc)}
+#b-col input:focus-visible{outline:1.5px solid currentColor;outline-offset:3px}
+#fiche .src{font-size:13px;opacity:.65;margin-top:16px;font-style:italic}
+
 #fond img.plan{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;will-change:transform;pointer-events:none}
 #c,#h{will-change:transform}
 html,body{overscroll-behavior:none;-webkit-text-size-adjust:100%}
